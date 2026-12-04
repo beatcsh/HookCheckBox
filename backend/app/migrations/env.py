@@ -1,8 +1,8 @@
 import os
 from dotenv import load_dotenv
-from core.database import Base
+from app.core.database import Base
 
-from models import WebHookEndpoint, WebhookRequest
+from app.models import WebhookEndpoint, WebhookRequest, WebhookReplay
 
 import asyncio
 from logging.config import fileConfig
